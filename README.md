@@ -90,8 +90,7 @@ For further resources related to Open Source Quantum Software Projects, please c
 - [pytket](https://cqcl.github.io/pytket/build/html/index.html) - Python module for interfacing with Cambridge Quantum Computing's t|ket>; a tool for circuit optimising and qubit allocation.
 - [QCL](http://tph.tuwien.ac.at/~oemer/qcl.html) - Older, C like language for quantum computers. Only has a simulator and debugger.
 - [Qiskit SDK](https://qiskit.org) - Software development kit by IBM for writing and running quantum algorithms on simulators and real hardware.
-- [Qiskit.js](https://github.com/QISKit/qiskit-js) - Qiskit for Java
-Script made by IBM.- [QLOOM](https://github.com/nazeeh111/QLOOM) - Compiles small quantum circuits on a CPU and checks the logical operator numerically, including placement and global phase, before export.
+- [Qiskit.js](https://github.com/QISKit/qiskit-js) - Qiskit for JavaScript made by IBM.- [QLOOM](https://github.com/nazeeh111/QLOOM) - Compiles small quantum circuits on a CPU and checks the logical operator numerically, including placement and global phase, before export.
 - [Qrack](https://vm6502q.readthedocs.io) - High performance LGPL-licensed C++ quantum simulator library, documentation, and test code.
 - [Quantum++](https://github.com/vsoftco/qpp) - High performance modern C++11 quantum computing library.
 - [Quantum Inspire](https://www.quantum-inspire.com/) - Platform to run quantum algorithms on simulators or quantum hardware - by QuTech.
